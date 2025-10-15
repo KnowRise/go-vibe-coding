@@ -1,0 +1,6 @@
+go-api/book-app
+go-api/data/book.db
+go-api/static
+
+react-app/node_modules
+react-app/dist
